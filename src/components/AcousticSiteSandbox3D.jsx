@@ -1258,7 +1258,7 @@ export default function AcousticSiteSandbox3D({
       },
     ]);
     setSelectedId(null);
-  }, [site]);
+  }, [site?.id]);
 
   useEffect(() => {
     const handleUp = () => setIsDragging(null);
@@ -2523,13 +2523,13 @@ export default function AcousticSiteSandbox3D({
                         <strong>Sound Drop:</strong> <span className="spec-highlight">📉 {sp.soundDropLabel}</span>
                       </span>
                       <span className="spec-item">
-                        <strong>Water:</strong> {sp.waterUsageGalPerAcre.toLocaleString()} gal/ac/yr
+                        <strong>Water:</strong> {(sp.annualWaterGallonsPerAcre ?? sp.waterUsageGalPerAcre ?? 0).toLocaleString()} gal/ac/yr
                       </span>
                       <span className="spec-item">
                         <strong>Specimen Cost:</strong> ${sp.costPerTree}
                       </span>
                       <span className="spec-item">
-                        <strong>Growth:</strong> {sp.growthRate}
+                        <strong>Growth:</strong> {sp.growthRate || "1–2 ft/yr"}
                       </span>
                     </div>
                   </div>

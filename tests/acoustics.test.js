@@ -114,6 +114,15 @@ test("datacenter sites are properly configured with regional species", () => {
     assert.ok(site.municipalNoiseLimitDba >= 35 && site.municipalNoiseLimitDba <= 65);
     assert.ok(REGIONAL_TREE_SPECIES[site.recommendedTreeId], "Site has valid recommended native tree");
   }
+
+  // Ensure all tree species have complete metadata for modal rendering
+  for (const [key, sp] of Object.entries(REGIONAL_TREE_SPECIES)) {
+    assert.ok(sp.name, `Species ${key} has name`);
+    assert.ok(typeof sp.annualWaterGallonsPerAcre === "number", `Species ${key} has annualWaterGallonsPerAcre number`);
+    assert.ok(typeof sp.costPerTree === "number", `Species ${key} has costPerTree number`);
+    assert.ok(sp.growthRate, `Species ${key} has growthRate`);
+    assert.ok(sp.soundDropLabel, `Species ${key} has soundDropLabel`);
+  }
 });
 
 test("calculateNoiseAtPoint computes sound levels and sensation based on distance", () => {

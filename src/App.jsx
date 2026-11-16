@@ -215,21 +215,23 @@ export default function App() {
             <div className={`viewport-display ${viewportMode === "split" ? "split-mode" : "single-frame"}`}>
               {(viewportMode === "twin" || viewportMode === "split") && (
                 <div className="canvas-wrapper">
-                  <Suspense fallback={<div className="loading-canvas">Initializing 3D Spatial Acoustic Scene...</div>}>
-                    <AcousticSiteSandbox3D
-                      site={activeSite}
-                      running={running}
-                      itPowerKw={itPowerKw}
-                      fanSpeedPercent={fanSpeedPercent}
-                      timeOfDay={timeOfDay}
-                      onChangeTimeOfDay={setTimeOfDay}
-                      onOpenReport={(cfg) => {
-                        if (cfg) handleUpdateConfig(cfg);
-                        setShowReport(true);
-                      }}
-                      onUpdateConfig={handleUpdateConfig}
-                    />
-                  </Suspense>
+                  <ErrorBoundary>
+                    <Suspense fallback={<div className="loading-canvas">Initializing 3D Spatial Acoustic Scene...</div>}>
+                      <AcousticSiteSandbox3D
+                        site={activeSite}
+                        running={running}
+                        itPowerKw={itPowerKw}
+                        fanSpeedPercent={fanSpeedPercent}
+                        timeOfDay={timeOfDay}
+                        onChangeTimeOfDay={setTimeOfDay}
+                        onOpenReport={(cfg) => {
+                          if (cfg) handleUpdateConfig(cfg);
+                          setShowReport(true);
+                        }}
+                        onUpdateConfig={handleUpdateConfig}
+                      />
+                    </Suspense>
+                  </ErrorBoundary>
                 </div>
               )}
 

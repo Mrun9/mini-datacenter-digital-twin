@@ -17,6 +17,8 @@ export const REGIONAL_TREE_SPECIES = {
     soundDropLabel: "−1.8 dB / tree row (0.18 dB/m)",
     acousticAbsorptionCoeff: 0.18, // dB per meter of buffer depth
     annualWaterGallonsPerAcre: 15000, // Very low once established, rain-sustained
+    waterUsageGalPerAcre: 15000,
+    growthRate: "1.5–2 ft/yr (Moderate)",
     annualMaintenanceCostPerMeter: 12, // $ / meter / year (minimal pruning, naturally pest-hardy)
     costPerTree: 75,
     co2AbsorptionKgPerTreePerYear: 22,
@@ -45,6 +47,8 @@ export const REGIONAL_TREE_SPECIES = {
     soundDropLabel: "−1.4 dB / tree row (0.14 dB/m)",
     acousticAbsorptionCoeff: 0.14,
     annualWaterGallonsPerAcre: 4500, // Extreme drought tolerance, drip xeriscape only
+    waterUsageGalPerAcre: 4500,
+    growthRate: "1.5–2.5 ft/yr (Moderate)",
     annualMaintenanceCostPerMeter: 9, // Extremely low maintenance, heat-thriving
     costPerTree: 65,
     co2AbsorptionKgPerTreePerYear: 16,
@@ -73,6 +77,8 @@ export const REGIONAL_TREE_SPECIES = {
     soundDropLabel: "−2.2 dB / tree row (0.22 dB/m)",
     acousticAbsorptionCoeff: 0.22,
     annualWaterGallonsPerAcre: 0, // 100% natural rainfall in PNW
+    waterUsageGalPerAcre: 0,
+    growthRate: "2–3 ft/yr (Rapid)",
     annualMaintenanceCostPerMeter: 14,
     costPerTree: 95,
     co2AbsorptionKgPerTreePerYear: 32,
@@ -101,6 +107,8 @@ export const REGIONAL_TREE_SPECIES = {
     soundDropLabel: "−2.0 dB / tree row (0.20 dB/m)",
     acousticAbsorptionCoeff: 0.20,
     annualWaterGallonsPerAcre: 0, // 100% oceanic rainfall
+    waterUsageGalPerAcre: 0,
+    growthRate: "0.5–1 ft/yr (Dense/Slow)",
     annualMaintenanceCostPerMeter: 11,
     costPerTree: 85,
     co2AbsorptionKgPerTreePerYear: 18,
@@ -129,6 +137,8 @@ export const REGIONAL_TREE_SPECIES = {
     soundDropLabel: "−1.6 dB / tree row (0.16 dB/m)",
     acousticAbsorptionCoeff: 0.16,
     annualWaterGallonsPerAcre: 22000,
+    waterUsageGalPerAcre: 22000,
+    growthRate: "5–8 ft/yr (Very Rapid)",
     annualMaintenanceCostPerMeter: 18,
     costPerTree: 55,
     co2AbsorptionKgPerTreePerYear: 28,
